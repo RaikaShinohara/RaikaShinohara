@@ -18,7 +18,7 @@ From Android and Linux to Windows, iOS and beyond — experimenting with kernels
 
 ### Projects
 
-- **[LineageOS 23.2](https://github.com/RaikaShinohara/lineage-r9q2)** — Android 16 for the Galaxy S21 FE.
+- **[LineageOS 23.2](https://github.com/RaikaShinohara/lineage-r9qb2)** — Android 16 for the Galaxy S21 FE.
 
 
 ### GitHub
